@@ -1,0 +1,7 @@
+# Mengabaikan pengaturan lokal VS Code
+.vscode/
+
+# Mengabaikan file log, cache, atau sistem OS
+*.log
+.DS_Store
+Thumbs.db
