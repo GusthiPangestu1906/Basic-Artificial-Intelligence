@@ -14,3 +14,6 @@ Kumpulan proyek pembelajaran **Kecerdasan Buatan (Artificial Intelligence)** men
 
 ## 3. Natural Language Processing (`07-nlp-prolog-parser/`)
 - **`07-nlp-prolog-parser/`** — Implementasi *Natural Language Processing (NLP) Parser* menggunakan Prolog.
+
+## 4. Logika Fuzzy (`08-logika-fuzzy/`)
+- **`08-logika-fuzzy/`** — Implementasi Logika Fuzzy menggunakan Java.

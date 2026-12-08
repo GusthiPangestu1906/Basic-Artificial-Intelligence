@@ -1,0 +1,19 @@
+# Compiled Output
+build/
+nbbuild/
+dist/
+nbdist/
+*.class
+
+# NetBeans specific
+nbproject/private/
+nbproject/project.properties
+nbproject/project.xml
+nbproject/build-impl.xml
+
+# Log Files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
